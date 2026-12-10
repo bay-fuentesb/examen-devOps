@@ -1,0 +1,13 @@
+target/
+.git/
+.gitignore
+.github/
+.mvn/
+.vscode/
+.idea/
+*.iml
+*.class
+mvnw
+mvnw.cmd
+README.md
+*.md
