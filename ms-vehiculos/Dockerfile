@@ -28,8 +28,9 @@ FROM eclipse-temurin:21-jre-alpine AS runtime
 
 WORKDIR /app
 
-# Crear usuario y grupo sin privilegios de root
-RUN addgroup -S appgroup && \
+# Actualizar paquetes del SO para corregir CVEs y crear usuario sin privilegios
+RUN apk upgrade --no-cache && \
+    addgroup -S appgroup && \
     adduser -S appuser -G appgroup
 
 COPY --from=builder --chown=appuser:appgroup /app/target/app.jar /app/app.jar
