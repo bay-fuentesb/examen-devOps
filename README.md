@@ -8,8 +8,8 @@ Microservicio **ms-vehiculos** (CRUD de vehículos) con ciclo de vida automatiza
 
 | Nombre | Aporte principal |
 |---|---|
-| Yvanni Munoz | [ej. pipeline, Docker] |
-| Bayron Fuentes | [ej. seguridad, despliegue] |
+| Yvanni Munoz | pipeline, Docker |
+| Bayron Fuentes | seguridad, despliegue |
 
 ## Tecnologías
 
